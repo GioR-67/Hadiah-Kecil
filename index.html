@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f1e8">
+  <meta name="description" content="A little anniversary experience, made with love.">
+  <title>A Month of Us — Our Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Our Little Universe home">
+      <span class="wordmark-star">✳</span> our little universe
+    </a>
+    <button class="music-button" id="music-toggle" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="music-label">Play our song</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- CHAPTER 1: OPENING -->
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <span class="tiny-star star-a" aria-hidden="true">✦</span>
+      <span class="tiny-star star-b" aria-hidden="true">✧</span>
+      <span class="tiny-star star-c" aria-hidden="true">✳</span>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE NOTE FOR YOU <span class="eyebrow-line"></span></p>
+        <h1 id="hero-title">It's been <em>one month</em>...</h1>
+        <p class="hero-subtitle">since we started dating,<br class="desktop-break"> every moment has meant so much to me.</p>
+        <p class="hero-note">A few little pieces of us, tucked into one place.</p>
+        <button class="primary-button" id="begin-button" type="button">
+          <span>Open our memories</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="hero-footnote">made with love, just for you <span aria-hidden="true">♡</span></p>
+      </div>
+      <div class="hero-bottom-mark" aria-hidden="true"><span></span> 01 / 04 <span></span></div>
+    </section>
+
+    <!-- CHAPTER 2: MEMORY GAME -->
+    <section class="chapter game-section section-wrap" id="game-section" aria-labelledby="game-title">
+      <div class="section-heading">
+        <p class="eyebrow">BEFORE WE TURN THE PAGE</p>
+        <h2 id="game-title">A little game, <em>for you.</em></h2>
+        <p class="section-intro">Find all four matching pairs. Every little piece belongs somewhere.</p>
+      </div>
+
+      <div class="game-panel">
+        <div class="game-topline">
+          <span class="game-label"><span class="status-dot"></span> MEMORY MATCH</span>
+          <div class="game-stats">
+            <span><strong id="pairs-count">0</strong><span> / 4 pairs</span></span>
+            <span class="stat-divider">·</span>
+            <span><strong id="moves-count">0</strong><span> moves</span></span>
+          </div>
+        </div>
+        <div class="game-grid" id="game-grid" aria-label="Memory matching game">
+          <!-- Cards are created by script.js -->
+        </div>
+        <div class="game-bottomline">
+          <p id="game-hint" aria-live="polite">Take your time. There's no rush here.</p>
+          <button class="text-button" id="restart-button" type="button">Start again ↻</button>
+        </div>
+      </div>
+
+      <div class="unlock-message" id="unlock-message" hidden>
+        <span class="unlock-sparkle" aria-hidden="true">✧</span>
+        <div>
+          <h3>You found all the little pieces!</h3>
+          <p>Now, let's look back at our little story.</p>
+        </div>
+        <button class="primary-button small-button" id="unlock-button" type="button">Unlock our memories <span class="button-arrow" aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: SCRAPBOOK. Hidden until the game is completed. -->
+    <section class="chapter scrapbook-section section-wrap" id="memories-section" aria-labelledby="memories-title" hidden>
+      <div class="section-heading scrapbook-heading">
+        <p class="eyebrow">A COLLECTION OF LITTLE THINGS</p>
+        <h2 id="memories-title">Our little <em>scrapbook.</em></h2>
+        <p class="section-intro">We haven't met face to face yet, but that doesn't mean we have no memories to keep.</p>
+        <p class="scrapbook-instruction"><span class="instruction-spark">✳</span> Tap any photograph to open it, take a closer look, and wander through our little moments.</p>
+      </div>
+
+      <div class="scrapbook-grid" aria-label="Six memories from our first month">
+        <article class="memory-note note-tall">
+          <button class="photo-frame photo-sunrise" type="button" data-photo="assets/memories/first-hello.webp" data-alt="The first hello" aria-label="Open photograph: The first hello" aria-haspopup="dialog">
+            <span class="photo-stamp">01 <span> / 06</span></span><span class="photo-symbol" aria-hidden="true">☼</span>
+            <span class="photo-caption">halooo3</span>
+            <span class="photo-view-cue" aria-hidden="true"><span>TAKE A CLOSER LOOK</span><span class="view-cue-mark">↗</span></span>
+          </button>
+          <div class="note-copy">
+            <p class="note-date">"HALO"</p>
+            <h3>The first hello</h3>
+            <p>Ini adalah pertama kali kita pindah ke WhatsApp, karena alasannya "Tiktok boros", dimana pada saat itu aku tidak menyangka seluruh keberuntungan ini jatuh padaku.</p>
+            <span class="tape tape-pink" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <article class="memory-note note-tilt-left">
+          <button class="photo-frame photo-evening" type="button" data-photo="assets/memories/calls-that-lasted.webp" data-alt="Calls that lasted" aria-label="Open photograph: Calls that lasted" aria-haspopup="dialog">
+            <span class="photo-stamp">02 <span> / 06</span></span><span class="photo-symbol" aria-hidden="true">☾</span>
+            <span class="photo-caption">it's your answer</span>
+            <span class="photo-view-cue" aria-hidden="true"><span>TAKE A CLOSER LOOK</span><span class="view-cue-mark">↗</span></span>
+          </button>
+          <div class="note-copy">
+            <p class="note-date">THE ANSWER</p>
+            <h3>The beginning of us</h3>
+            <p>10 November 2026. Ya, kamu menerimaku menjadi pacarmu, dan ini adalah pertama kalinya dalam sejarah aku memiliki seorang pacar. Terima kasih sudah jujur mengenai perasaanmu, karena sebenarnya aku juga menyukai dirimu dari lama, dan aku sangat takut mengungkapkannya. Terima kasih ya... </p>
+            <span class="tape tape-yellow" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <article class="memory-note note-tilt-right">
+          <button class="photo-frame photo-flowers" type="button" data-photo="assets/memories/our-little-things.webp" data-alt="Our little things" aria-label="Open photograph: Our little things" aria-haspopup="dialog">
+            <span class="photo-stamp">03 <span> / 06</span></span><span class="photo-symbol" aria-hidden="true">✿</span>
+            <span class="photo-caption">button pin and keychain</span>
+            <span class="photo-view-cue" aria-hidden="true"><span>TAKE A CLOSER LOOK</span><span class="view-cue-mark">↗</span></span>
+          </button>
+          <div class="note-copy">
+            <p class="note-date">SOMETHING SMALL AND PRECIOUS</p>
+            <h3>A Little Something From You</h3>
+            <p>14 November 2026. Hadiah yang kamu belikan untukku telah sampai di rumahku, dan pada saat itu juga, langsung kupasangkan ke tas sekolahku. Sebuah gantungan kunci gitar dan dua buah pin button yang lucu :3, aku sangat menghargainya dan sangat menjaga hadiah itu baik-baik. Apalagi kamu tahu sendiri kalau love languageku receiving gifts. Terimak kasih ya...</p>
+            <span class="tape tape-blue" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <article class="memory-note note-tilt-left">
+          <button class="photo-frame photo-midnight" type="button" data-photo="assets/memories/late-night-stories.webp" data-alt="Late-night stories" aria-label="Open photograph: Late-night stories" aria-haspopup="dialog">
+            <span class="photo-stamp">04 <span> / 06</span></span><span class="photo-symbol" aria-hidden="true">✧</span>
+            <span class="photo-caption">so cutee</span>
+            <span class="photo-view-cue" aria-hidden="true"><span>TAKE A CLOSER LOOK</span><span class="view-cue-mark">↗</span></span>
+          </button>
+          <div class="note-copy">
+            <p class="note-date">CUTE PHOTO (imo)</p>
+            <h3>My Favorite View</h3>
+            <p>Dari sekian banyak fotomu yang ada di galeriku, ini adalah favoritku. Di foto ini kamu terlihat sangat lucu, menggemaskan, dan cantik(kamu selalu cantik kok, jangan khawatir)</p>
+            <span class="tape tape-pink" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <article class="memory-note note-tilt-right">
+          <button class="photo-frame photo-notes" type="button" data-photo="assets/memories/little-updates.webp" data-alt="Little updates" aria-label="Open photograph: Little updates" aria-haspopup="dialog">
+            <span class="photo-stamp">05 <span> / 06</span></span><span class="photo-symbol" aria-hidden="true">♡</span>
+            <span class="photo-caption">you were part of my day</span>
+            <span class="photo-view-cue" aria-hidden="true"><span>TAKE A CLOSER LOOK</span><span class="view-cue-mark">↗</span></span>
+          </button>
+          <div class="note-copy">
+            <p class="note-date">INGAME MOMENT</p>
+            <h3>Together, Even In Another World</h3>
+            <p>Kamu harus tahu, bahwa aku sangat senang pada saat itu bisa memiliki lover di game favoritku, yang telah aku mainkan sejak kelas 2 SD. Oleh karena itu, kamu tidak harus selalu main solo rank lagi, ajak aku main! walau aku terlihat sibuk, sakit, atau dalam kondisi apapun, pleasee ajak aku main! walau ada potensi untuk aku menolak permintaan itu, tapi please coba ajak dulu!</p>
+            <span class="tape tape-yellow" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <article class="memory-note note-wide">
+          <button class="photo-frame photo-sky" type="button" data-photo="assets/memories/things-ahead.jpg" data-alt="Things we're looking forward to" aria-label="Open photograph: Things we're looking forward to" aria-haspopup="dialog">
+            <span class="photo-stamp">06 <span> / 06</span></span><span class="photo-symbol" aria-hidden="true">☆</span>
+            <span class="photo-caption">i love you so much</span>
+            <span class="photo-view-cue" aria-hidden="true"><span>TAKE A CLOSER LOOK</span><span class="view-cue-mark">↗</span></span>
+          </button>
+          <div class="note-copy">
+            <p class="note-date">MOST MEMORABLE</p>
+            <h3>The Little Things</h3>
+            <p>Menurutku, semua hal yang kita lalui bersama selama satu bulan ini sangatlah istimewa. Tapi jika aku disuruh memilih satu moment yang paling berarti, inilah yang kupilih. Mungkin menurutmu itu hanyalah sebuah ketikan pendek, tapi menurutku itu sangat-sangat berarti dan sangat menyentuh pada saat aku bangun tidur. Kamu bisa bayangkan, di saat aku bangun tidur, aku langsung tersenyum sendiri saat menatap ke layar ponselku melihat pesan manis darimu.</p>
+            <span class="tape tape-pink" aria-hidden="true"></span>
+          </div>
+        </article>
+      </div>
+      <div class="scrapbook-footer">
+        <span class="handwritten">to be continued...</span>
+        <span class="doodle-heart" aria-hidden="true">♡</span>
+      </div>
+      <div class="continue-wrap">
+        <p>One last little thing.</p>
+        <button class="primary-button" id="finale-button" type="button">Turn the last page <span class="button-arrow" aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: HEART + LETTER. Hidden until the scrapbook's final button. -->
+    <section class="chapter finale-section section-wrap" id="finale-section" aria-labelledby="finale-title" hidden>
+      <div class="finale-sky" aria-hidden="true">
+        <canvas id="heart-canvas"></canvas>
+        <div class="finale-glow"></div>
+      </div>
+      <div class="finale-copy">
+        <article class="letter-sheet" aria-label="A letter for you">
+          <div class="letter-paper-meta"><span>WRITTEN FOR YOU</span><span>NO. 001 <i>✳</i></span></div>
+          <p class="eyebrow">AND HERE WE ARE</p>
+          <h2 id="finale-title">Happy monthsary, <em>Savira.</em></h2>
+          <p class="finale-subtitle">Terima kasih telah menjadikan bulan ini sebagai sesuatu yang begitu layak untuk dikenang.</p>
+          <div class="letter-divider"><span></span><span class="letter-heart">♡</span><span></span></div>
+          <div class="love-letter">
+            <p>Kurasa kamu harus mengetahuinya, bahwa aku sangat-sangat bersyukur dipertemukan denganmu. Aku memang tidak memiliki track record pacaran sama sekali, tapi kali ini aku merasakannya untuk pertama kalinya. Betapa tulusnya rasa cintamu padaku. Seperti yang pernah kubilang, ini sangat-sangat melebihi ekspektasiku. Aku benar-benar bisa merasakannya lewat semua tingkah lakumu. Bahkan kamu sampai termotivasi lagi untuk menulis karenaku, dan hal itu sangat menyentuh hatiku. Aku merasa bahwa satu bulan yang sudah kita lewati terasa sangat-sangat spesial. Aku menghargai setiap momen kecil yang terjadi diantara kita, setiap game yang kita lewati, setiap candaan yang kita lakukan, semuanya yang kita lakukan bersama-sama. Selama menjadi pacarmu, aku benar-benar merasa dicintai dan selalu mendapat banyak perhatian olehmu. Meskipun kamu sibuk bekerja, kamu tetap bisa meluangkan waktu untuk sekedar mengabariku, dan aku sangat mengapresiasi hal itu. Kamu hebat banget ce.</p>
+            <p>Meski kadang kamu terlihat marah-marah, dan emosimu tak dapat kukendalikan, dan membuatku kadang kebingungan sendiri bagaimana aku mengatasinya, but it’s okayy. Mungkin itu caramu sendiri untuk melampiaskan rasa lelahmu. Setiap orang memiliki caranya sendiri untuk melampiaskan rasa lelah mereka. Tapi kalo boleh saran, jangan lampiaskan rasa marah itu ke orang terdekatmu ya. Mungkin iya, orang disana itu kebanyakan “ngga baperan”, tetapi cara itu juga tidak dapat dibenarkan karena dapat menyakiti hati orang lain. Kita masih memiliki banyak sekali hal itu untuk dilakukan. Bahkan kita belum pernah bertemu secara langsung bukan? Aku juga tidak tahu pasti hal apa yang menanti kita kedepannya. Aku hanya berharap, saat kamu datang ke Solo, kamu bisa merasa senang. Aku juga berharap agar kita bisa terus saling mengenal dan memahami satu sama lain. Melewati hari-hari berikutnya bersama seperti biasanya. Aku ingin suatu hari nanti, ketika kita melihat perjalanan ini, kita bisa tersenyum karena telah melalui begitu banyak hal bersama.</p>
+            <p class="letter-signoff">Selamat satu bulan. Semoga ini hanyalah permulaan dari begitu banyak cerita yang masih menunggu untuk kita tulis bersama. <span aria-hidden="true">♡</span></p>
+          </div>
+          <p class="finale-signature">Made with love <span aria-hidden="true">~GioR</span></p>
+          <div class="letter-paper-foot"><span>OUR LITTLE UNIVERSE</span><span>♡</span><span>DECEMBER — WITH LOVE</span></div>
+        </article>
+      </div>
+      <button class="back-to-top" id="back-to-top" type="button">back to the beginning ↑</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>OUR LITTLE UNIVERSE</span><span>MADE WITH LOVE · 01</span>
+  </footer>
+
+  <dialog class="memory-viewer" id="memory-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-shell">
+      <header class="viewer-header">
+        <div class="viewer-brand"><span>✳</span> OUR LITTLE SCRAPBOOK</div>
+        <button class="viewer-close" id="viewer-close" type="button" aria-label="Close photograph viewer">×</button>
+      </header>
+      <div class="viewer-progress-row">
+        <span id="viewer-counter">MEMORY 01 / 06</span>
+        <div class="viewer-progress" aria-hidden="true"><span id="viewer-progress-fill"></span></div>
+        <span>LOOK CLOSER</span>
+      </div>
+      <div class="viewer-main">
+        <button class="viewer-nav viewer-prev" id="viewer-prev" type="button" aria-label="Previous memory">←</button>
+        <div class="viewer-stage" id="viewer-stage">
+          <div class="viewer-art photo-sunrise" id="viewer-art"></div>
+          <button class="viewer-zoom" id="viewer-zoom" type="button" aria-pressed="false"><span aria-hidden="true">⌕</span> <span id="viewer-zoom-label">Zoom in</span></button>
+          <span class="viewer-stage-caption">A MOMENT, KEPT CLOSE</span>
+        </div>
+        <button class="viewer-nav viewer-next" id="viewer-next" type="button" aria-label="Next memory">→</button>
+      </div>
+      <div class="viewer-details">
+        <p class="viewer-kicker" id="viewer-kicker">THE BEGINNING · 01</p>
+        <h2 id="viewer-title">The first hello</h2>
+        <p id="viewer-copy"></p>
+      </div>
+      <footer class="viewer-footer"><span>OUR LITTLE UNIVERSE <i>♡</i></span><span>SWIPE OR USE THE ARROWS TO WANDER</span></footer>
+    </div>
+  </dialog>
+
+  <audio id="background-music" src="assets/Radio.mp3" loop preload="none"></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
